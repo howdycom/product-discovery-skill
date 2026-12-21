@@ -1,6 +1,6 @@
 # Product Discovery Skill
 
-An agent skill for turning a product idea or key result into a one-page discovery brief. It helps you define the business outcome, find the people and evidence that can clarify the problem, and choose the next test.
+An agent skill for turning a product idea or key result into a one-page discovery brief. It helps you define the business outcome, find the people and evidence that can clarify the problem, and decide what to investigate next.
 
 ## Install
 
@@ -21,6 +21,6 @@ For an existing skill directory, copy [`SKILL.md`](SKILL.md) into it. Start a ne
 
 Invoke the skill and give it a discovery question.
 
-> Draft a discovery brief for reducing the time it takes a new customer to get their first useful result. Suggest whom to interview, what evidence to ask for, and how to test our biggest assumption.
+> Draft a discovery brief for reducing the time it takes a new customer to get their first useful result. Explain why customers care, what else could explain the delay, and what evidence would connect it to our key result.
 
 The workflow follows Matt LeMay’s one-page or one-hour rule. Share the draft for feedback as soon as you reach either limit.
